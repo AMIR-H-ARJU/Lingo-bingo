@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Mohammad Amir",
+    "role": "Founder & Full-Stack Developer",
+    "bio": "Passionate about language learning and web development.",
+    "photo": "/amir.jpg"
+  },
+  {
+    "name": "Anika Khairun",
+    "role": "UI/UX Designer",
+    "bio": "Anika designs intuitive and beautiful user interfaces and experiences.",
+    "photo": "/girl gentle.jpg"
+  },
+  {
+    "name": "Ayesha Rahman",
+    "role": "Content Strategist",
+    "bio": "Ayesha ensures every lesson is clear, culturally sensitive, and aligned.",
+    "photo": "/girl.png"
+  },
+  {
+    "name": "Nichola De Costa",
+    "role": "Frontend Developer",
+    "bio": "Rahul brings the interface to life with clean code and interactive features.",
+    "photo": "/gentleman2.jpg"
+  },
+  {
+    "name": "Fatima Noor",
+    "role": "Community Manager",
+    "bio": "Fatima supports our learners every step of the way.",
+    "photo": "/girl2.png"
+  },
+  {
+    "name": "Fander ",
+    "role": "Associate Manager",
+    "bio": "Fander supports our Institute every step with his caliber.",
+    "photo": "/gentle2.jpg"
+  }
+]
